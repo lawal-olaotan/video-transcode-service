@@ -1,0 +1,22 @@
+{
+  "name": "video-transcode-service",
+  "module": "index.ts",
+  "type": "commonjs",
+  "private": true,
+  "scripts": {
+    "build:dev": "bun build index.ts --outdir ./build --splitting --target node --hot",
+    "build": "rm -rf build && bun build index.ts --outdir ./build --target node --packages external && cp package.json bun.lock build/ && cd build && bun install --production --frozen-lockfile --omit=peer",
+    "zip": "cd build && zip -r build.zip ."
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.162",
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@aws-sdk/client-mediaconvert": "^3.1101.0",
+    "@aws-sdk/client-s3": "^3.1101.0"
+  }
+}
