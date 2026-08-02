@@ -1,7 +1,7 @@
 {
   "name": "video-transcode-service",
   "module": "index.ts",
-  "type": "commonjs",
+  "type": "module",
   "private": true,
   "scripts": {
     "build:dev": "bun build index.ts --outdir ./build --splitting --target node --hot",

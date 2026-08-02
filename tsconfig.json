@@ -6,7 +6,6 @@
     "module": "commonjs",
     "moduleDetection": "auto",
     "preserveConstEnums": true,
-    "jsx": "react-jsx",
     "allowJs": true,
     "sourceMap": false,
     "esModuleInterop": true,
